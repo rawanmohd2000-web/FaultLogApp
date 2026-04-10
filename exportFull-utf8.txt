@@ -1,0 +1,45 @@
+﻿Starting Metro Bundler
+warning: Bundler cache is empty, rebuilding (this may take a minute)
+Web .\index.ts ΓûôΓûôΓûôΓûôΓûôΓûæΓûæΓûæΓûæΓûæΓûæΓûæΓûæΓûæΓûæΓûæ 31.6% ( 9/16)
+Web .\index.ts ΓûôΓûôΓûôΓûôΓûôΓûôΓûôΓûæΓûæΓûæΓûæΓûæΓûæΓûæΓûæΓûæ 49.1% (272/388)
+Web .\index.ts ΓûôΓûôΓûôΓûôΓûôΓûôΓûôΓûôΓûôΓûôΓûôΓûôΓûôΓûôΓûôΓûæ 94.6% (600/617)
+Web Bundling failed 11445ms index.ts (637 modules)
+node.exe : Error: Unable to resolve module @lottiefiles/dotlottie-react from C:\Users\hamza\OneDrive\Desktop\TOP IMPORTANT FOLDER\fault logging app\fault_logging_rn\node_modules\lottie-react-native\lib\module\LottieView\index.web.js: @lottiefiles/dotlottie-react could not be found within the project or in these directories:
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo              : NotSpecified: (Err    or: Unable t...se dire    ctories::String) [], R    emoteException
+    + FullyQualifiedErrorI    d : NativeCommandError
+ 
+  node_modules
+[0m [90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { forwardRef[33m,[39m useImperativeHandle[33m,[39m useEffect[33m,[39m useCallback[33m,[39m useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 2 |[39m [36mimport[39m { parsePossibleSources } [36mfrom[39m [32m'./utils'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 3 |[39m [36mimport[39m { [33mDotLottieReact[39m } [36mfrom[39m [32m'@lottiefiles/dotlottie-react'[39m[33m;[39m
+ [90m   |[39m                                 [31m[1m^[22m[39m
+ [90m 4 |[39m [36mconst[39m [33mLottieView[39m [33m=[39m [90m/*#__PURE__*/[39mforwardRef(({
+ [90m 5 |[39m   source[33m,[39m
+ [90m 6 |[39m   speed[33m,[39m[0m
+
+Import stack:
+
+ node_modules\lottie-react-native\lib\module\LottieView\index.web.js
+ | import "@lottiefiles/dotlottie-react"
+
+ node_modules\lottie-react-native\lib\module\index.js
+ | import "./LottieView"
+
+ src\screens\LoginScreen.tsx
+ | import "lottie-react-native"
+
+ src\navigation\AppNavigator.tsx
+ | import "../screens/LoginScreen"
+
+ App.tsx
+ | import "./src/navigation/AppNavigator"
+
+ index.ts
+ | import "./App"
+
+ 
+ | import "./index.ts"
+

@@ -1,0 +1,6 @@
+﻿Starting Metro Bundler
+warning: Bundler cache is empty, rebuilding (this may take a minute)
+Web .\index.ts ΓûôΓûôΓûôΓûôΓûôΓûæΓûæΓûæΓûæΓûæΓûæΓûæΓûæΓûæΓûæΓûæ 31.6% ( 9/16)
+Web .\index.ts ΓûôΓûôΓûôΓûôΓûôΓûôΓûæΓûæΓûæΓûæΓûæΓûæΓûæΓûæΓûæΓûæ 42.1% (210/334)
+Web .\index.ts ΓûôΓûôΓûôΓûôΓûôΓûôΓûôΓûôΓûôΓûôΓûôΓûôΓûôΓûæΓûæΓûæ 85.7% (547/591)
+Web Bundling failed 12745ms index.ts (637 modules)
